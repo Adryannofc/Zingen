@@ -1,0 +1,25 @@
+.btn {
+  border: 0;
+  background-color: transparent;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+
+  border-radius: .5rem;
+  cursor: pointer;
+  font: var(--fw-md) var(--fs-base)/1.5rem var(--ff-sans);
+}
+
+.btn-sm {
+  font-size: var(--fs-sm);
+}
+
+.btn-md {
+  font-size: var(--fs-base);
+}
+
+.btn-lg{
+  font-size: 1.125rem;
+}
